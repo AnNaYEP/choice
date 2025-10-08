@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 25.4.8, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Ebene_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 1000 1000" style="enable-background:new 0 0 1000 1000;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#F0F0F0;}
+	.st1{fill:#003F5E;}
+	.st2{fill:#74A4FF;}
+	.st3{fill:none;stroke:#4F8EFF;stroke-width:20;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st4{fill:#FFC500;}
+	.st5{fill:#FFFFFF;}
+	.st6{fill:none;stroke:#FFC500;stroke-width:50;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st7{fill:none;stroke:#00617F;stroke-width:50;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st8{fill:#3C3C3B;}
+	.st9{fill:none;stroke:#00799E;stroke-width:50;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st10{fill:#FF9D00;}
+	.st11{fill:#00617F;}
+	.st12{fill:#DDC09E;}
+	.st13{fill:#4F8EFF;}
+	.st14{fill:#00799E;}
+	.st15{fill:#95C1FF;}
+	.st16{fill-rule:evenodd;clip-rule:evenodd;fill:#FFC500;}
+	.st17{fill:none;stroke:#74A4FF;stroke-width:20;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st18{fill:none;stroke:#00617F;stroke-width:20;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st19{fill:none;stroke:#FF9D00;stroke-width:40.9507;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st20{fill:none;stroke:#FF9D00;stroke-width:20;stroke-miterlimit:10;}
+	.st21{fill:none;stroke:#FFC500;stroke-width:20;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st22{fill:#74A4FF;stroke:#003F5E;stroke-width:3;stroke-miterlimit:10;}
+	.st23{fill:#95C1FF;stroke:#00617F;stroke-width:3;stroke-miterlimit:10;}
+	.st24{fill:#00617F;enable-background:new    ;}
+	.st25{opacity:0.1;enable-background:new    ;}
+	.st26{fill:#FF9D00;enable-background:new    ;}
+</style>
+<circle class="st0" cx="500" cy="500" r="500"/>
+<path class="st1" d="M784,720.2H216c-16.6,0-30-13.4-30-30V275.5c0-16.6,13.4-30,30-30h568c16.6,0,30,13.4,30,30v414.7
+	C814,706.8,800.5,720.2,784,720.2z"/>
+<g>
+	<line class="st18" x1="251.6" y1="600.4" x2="485.5" y2="600.4"/>
+	<line class="st18" x1="251.6" y1="647" x2="485.5" y2="647"/>
+	<line class="st18" x1="251.6" y1="553.7" x2="485.5" y2="553.7"/>
+	<line class="st18" x1="251.6" y1="507" x2="485.5" y2="507"/>
+	<line class="st18" x1="251.6" y1="460.4" x2="485.5" y2="460.4"/>
+</g>
+<g>
+	<path class="st4" d="M687.7,448.7H520.2v0c0,25.8,20.9,46.7,46.7,46.7h120.8V448.7z"/>
+	<g>
+		<g>
+			<path class="st4" d="M656.6,768L656.6,768c-17.2,0-31.1-13.9-31.1-31.1V511c0-34.4,27.9-62.3,62.3-62.3h0v288.1
+				C687.7,754,673.8,768,656.6,768z"/>
+			<path class="st10" d="M718.9,768L718.9,768c-17.2,0-31.1-13.9-31.1-31.1V448.7h0c34.4,0,62.3,27.9,62.3,62.3v225.8
+				C750,754,736.1,768,718.9,768z"/>
+		</g>
+		<circle class="st12" cx="687.7" cy="392.3" r="41.6"/>
+	</g>
+</g>
+<path class="st2" d="M470.5,309.9H266.6c-8.3,0-15,6.7-15,15v80.5c0,8.3,6.7,15,15,15h203.9c8.3,0,15-6.7,15-15v-80.5
+	C485.5,316.7,478.8,309.9,470.5,309.9z"/>
+</svg>

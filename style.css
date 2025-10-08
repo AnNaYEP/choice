@@ -1,0 +1,29 @@
+.footer {
+  color: white;
+}
+
+.topNav {
+  background-color: #251807;
+}
+
+.oText {
+  color: #ff9100;
+}
+
+.oBg {
+  background-color: #ff9100;
+}
+
+.boxBg {
+  background-color: #170e02;
+}
+
+.bodyBg {
+  background-image: url("./img/banner.svg");
+  background-size: cover
+}
+
+.footerBg {
+  background-image: url("./img/footer.svg");
+  background-size: cover
+}
